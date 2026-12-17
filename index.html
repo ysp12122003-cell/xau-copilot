@@ -60,7 +60,7 @@
       </a>
       <div class="hidden items-center gap-7 text-sm font-medium text-gray-300 md:flex">
         <a href="#fitur" class="transition hover:text-gold">Fitur Bot</a>
-        <a href="#simulasi" class="transition hover:text-gold">Preview</a>
+        <a href="#simulasi" class="transition hover:text-gold">Simulasi Chat</a>
         <a href="#harga" class="transition hover:text-gold">Harga Promo</a>
         <a href="#pembayaran" class="transition hover:text-gold">Cara Order</a>
       </div>
@@ -78,7 +78,7 @@
     <div class="mx-auto max-w-6xl px-5 text-center">
       <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-amber-400/40 bg-amber-400/10 px-4 py-1.5 text-xs font-bold text-goldLight">
         <span class="h-2 w-2 rounded-full bg-emeraldAccent animate-pulse"></span>
-        🔥 PROMO EARLY BIRD — Hemat 62% (Sisa 7 Slot)
+        🔥 PROMO EARLY BIRD — Slot Terbatas
       </div>
 
       <h1 class="mx-auto max-w-4xl text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-6xl">
@@ -92,7 +92,7 @@
       <div class="mt-9 flex flex-col items-center justify-center gap-3.5 sm:flex-row">
         <a href="#harga"
            class="btn-gold flex w-full items-center justify-center gap-2 rounded-xl px-7 py-4 text-sm font-bold text-obsidian shadow-xl shadow-gold/15 transition sm:w-auto">
-          Lihat Paket &amp; Promo QRIS →
+          Lihat Paket &amp; Promo →
         </a>
 
         <a href="https://t.me/XauCopilot" target="_blank" rel="noopener noreferrer"
@@ -194,40 +194,46 @@
     </div>
   </section>
 
-  <!-- Interactive Telegram Simulator -->
-  <section id="simulasi" class="border-t border-white/5 bg-black/40 py-20">
+  <!-- Simulasi Live Chat Telegram -->
+  <section id="simulasi" class="border-t border-white/5 bg-[#0A0C0F] py-20">
     <div class="mx-auto max-w-4xl px-5">
       <div class="text-center">
-        <h2 class="text-3xl font-extrabold text-white sm:text-4xl">Preview Pesan <span class="text-gold">Telegram</span></h2>
-        <p class="mt-3 text-sm text-gray-300 sm:text-base">Klik salah satu tombol di bawah untuk melihat contoh output nyata di Telegram.</p>
+        <h2 class="text-3xl font-extrabold text-white sm:text-4xl">
+          Simulasi <span class="text-emeraldAccent">Live Chat</span> Telegram
+        </h2>
+        <p class="mx-auto mt-3 max-w-xl text-sm text-gray-400 sm:text-base">
+          Pilih tab bot di bawah untuk melihat bagaimana pesan masuk secara real-time di Telegram Anda.
+        </p>
       </div>
 
       <!-- Tabs -->
-      <div class="mt-8 flex flex-wrap justify-center gap-2.5">
-        <button type="button" data-tab="scalping" class="tab-btn btn-gold cursor-pointer rounded-lg px-4 py-2.5 text-xs font-bold text-obsidian transition sm:text-sm">
-          ⚡ Sinyal Scalping
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <button type="button" data-tab="scalping" class="tab-btn cursor-pointer inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#E5B842] to-[#D4A024] px-5 py-3 text-xs font-bold text-obsidian shadow-lg shadow-gold/15 transition sm:text-sm">
+          <span>⚡</span> Sinyal Scalping M5
         </button>
-        <button type="button" data-tab="news" class="tab-btn cursor-pointer rounded-lg border border-white/15 bg-card px-4 py-2.5 text-xs font-semibold text-gray-200 transition hover:border-gold/50 sm:text-sm">
-          📰 Berita USD AI
+        <button type="button" data-tab="news" class="tab-btn cursor-pointer inline-flex items-center gap-2 rounded-xl border border-white/15 bg-[#151A22] px-5 py-3 text-xs font-semibold text-gray-200 transition hover:border-gold/50 sm:text-sm">
+          <span>🌐</span> Berita USD + AI
         </button>
-        <button type="button" data-tab="jurnal" class="tab-btn cursor-pointer rounded-lg border border-white/15 bg-card px-4 py-2.5 text-xs font-semibold text-gray-200 transition hover:border-gold/50 sm:text-sm">
-          📊 Jurnal Auto-Saldo
+        <button type="button" data-tab="jurnal" class="tab-btn cursor-pointer inline-flex items-center gap-2 rounded-xl border border-white/15 bg-[#151A22] px-5 py-3 text-xs font-semibold text-gray-200 transition hover:border-gold/50 sm:text-sm">
+          <span>📖</span> Jurnal Auto-Saldo
         </button>
       </div>
 
-      <!-- Chat Preview Box -->
-      <div class="mx-auto mt-6 max-w-lg overflow-hidden rounded-2xl border border-gold/30 bg-[#0E1621] shadow-2xl">
-        <div class="flex items-center justify-between border-b border-white/10 bg-[#17212B] px-4 py-3.5">
-          <div class="flex items-center gap-3">
-            <div class="flex h-10 w-10 items-center justify-center rounded-full border border-gold/40 bg-gold/20 text-xs font-extrabold text-gold">XC</div>
-            <div>
-              <p id="chat-title" class="text-sm font-bold text-white">XAU Copilot — Signal Bot</p>
-              <p class="text-[11px] font-medium text-emeraldAccent">bot • online</p>
-            </div>
+      <!-- Telegram Window -->
+      <div class="mx-auto mt-8 max-w-lg overflow-hidden rounded-2xl border border-white/10 bg-[#0E1621] shadow-2xl">
+        <!-- Header -->
+        <div class="flex items-center gap-3.5 border-b border-white/10 bg-[#17212B] px-5 py-4">
+          <div id="chat-avatar" class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-emeraldAccent text-lg text-obsidian shadow-md">
+            ⚡
           </div>
-          <span class="rounded-full bg-white/10 px-2.5 py-1 text-[10px] font-semibold text-gray-300">Telegram Preview</span>
+          <div>
+            <p id="chat-title" class="text-[15px] font-bold text-white">Bot Sinyal Scalping</p>
+            <p class="text-xs font-medium text-emeraldAccent">bot • online</p>
+          </div>
         </div>
-        <div id="chat-body" class="min-h-[240px] p-5 text-sm leading-relaxed text-white"></div>
+
+        <!-- Messages -->
+        <div id="chat-body" class="space-y-4 p-4 sm:p-5 text-sm leading-relaxed text-white"></div>
       </div>
     </div>
   </section>
@@ -251,8 +257,8 @@
           <h3 class="text-lg font-bold text-white">Paket Starter</h3>
           <p class="mt-1 text-xs text-gray-400">Cocok buat coba dulu</p>
           <div class="mt-5">
-            <span class="text-sm text-gray-500 line-through">Rp129.000</span>
-            <p class="text-3xl font-extrabold text-white">Rp49.000 <span class="text-xs font-normal text-gray-400">/ sekali bayar</span></p>
+            <span class="text-sm text-gray-500 line-through">Rp249.000</span>
+            <p class="text-3xl font-extrabold text-white">Rp99.000 <span class="text-xs font-normal text-gray-400">/ sekali bayar</span></p>
           </div>
           <ul class="mt-6 flex-1 space-y-3 text-sm text-gray-300">
             <li class="flex items-start gap-2"><span class="text-emeraldAccent">✔</span> Pilih 1 bot: Jurnal Auto-Saldo <b>ATAU</b> Berita USD AI</li>
@@ -261,7 +267,7 @@
           </ul>
           <a href="https://t.me/XauCopilot" target="_blank" rel="noopener noreferrer"
              class="mt-7 block w-full rounded-xl border border-white/20 bg-white/5 py-3 text-center text-sm font-bold text-white transition hover:border-gold/50 hover:text-gold">
-            Order via Telegram (QRIS)
+            Order Starter via Telegram
           </a>
         </div>
 
@@ -273,9 +279,9 @@
           <h3 class="text-lg font-bold text-white">Paket Pro</h3>
           <p class="mt-1 text-xs text-goldLight">Full 3 Bot XAU Copilot</p>
           <div class="mt-5">
-            <span class="text-sm text-gray-500 line-through">Rp399.000</span>
-            <p class="text-3xl font-extrabold text-gold">Rp149.000 <span class="text-xs font-normal text-gray-400">/ bulan</span></p>
-            <p class="mt-1 text-[11px] text-emeraldAccent">Atau Rp249.000 sekali bayar selamanya</p>
+            <span class="text-sm text-gray-500 line-through">Rp599.000</span>
+            <p class="text-3xl font-extrabold text-gold">Rp249.000 <span class="text-xs font-normal text-gray-400">/ bulan</span></p>
+            <p class="mt-1 text-[11px] text-emeraldAccent">Atau Rp449.000 sekali bayar selamanya</p>
           </div>
           <ul class="mt-6 flex-1 space-y-3 text-sm text-gray-200">
             <li class="flex items-start gap-2"><span class="text-gold">✔</span> <b>Bot Scalping M5 AI</b> (5–15 sinyal/hari, cocok scalping)</li>
@@ -294,8 +300,8 @@
           <h3 class="text-lg font-bold text-white">Paket VIP Setup</h3>
           <p class="mt-1 text-xs text-gray-400">Tinggal pakai, kami yang setting</p>
           <div class="mt-5">
-            <span class="text-sm text-gray-500 line-through">Rp750.000</span>
-            <p class="text-3xl font-extrabold text-white">Rp299.000 <span class="text-xs font-normal text-gray-400">/ terbatas 10 orang</span></p>
+            <span class="text-sm text-gray-500 line-through">Rp999.000</span>
+            <p class="text-3xl font-extrabold text-white">Rp599.000 <span class="text-xs font-normal text-gray-400">/ terbatas 10 orang</span></p>
           </div>
           <ul class="mt-6 flex-1 space-y-3 text-sm text-gray-300">
             <li class="flex items-start gap-2"><span class="text-emeraldAccent">✔</span> Semua fitur <b>Full 3 Bot</b></li>
@@ -351,4 +357,128 @@
         </a>
       </div>
     </div>
-  </sec
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 py-8 text-center text-xs text-gray-500">
+    <p>&copy; 2026 <span class="font-semibold text-gray-300">XAU Copilot</span>. Automated Gold Trading Tools.</p>
+  </footer>
+
+  <!-- Script Tab Simulator -->
+  <script>
+    const samples = {
+      scalping: {
+        title: "Bot Sinyal Scalping",
+        avatar: "⚡",
+        avatarBg: "bg-emeraldAccent text-obsidian",
+        html: `
+          <!-- Bubble 1: SELL -->
+          <div class="rounded-2xl rounded-tl-sm border border-white/5 bg-[#182533] p-4 shadow-md">
+            <p class="text-[13px] font-extrabold text-emeraldAccent">🚨 SINYAL SCALPING XAU/USD (5min)</p>
+            <div class="mt-2.5 space-y-1.5 text-[14px]">
+              <p><span class="text-gray-300">Arah:</span> <span class="font-bold text-rose-400">SELL</span></p>
+              <p><span class="text-gray-300">Entry:</span> <span class="font-mono font-semibold text-white">3675.18</span></p>
+              <p><span class="text-gray-300">SL (30 pip):</span> <span class="font-mono font-semibold text-rose-400">3678.18</span></p>
+              <p><span class="text-gray-300">TP (30 pip):</span> <span class="font-mono font-semibold text-emeraldAccent">3672.18</span></p>
+            </div>
+            <p class="mt-3 text-[13px] leading-relaxed text-gray-200">
+              <span class="font-bold text-goldLight">Alasan:</span> Terjadi tren penurunan yang konsisten dalam 5 candle terakhir dengan tekanan jual kuat menembus area support.
+            </p>
+            <p class="mt-2 text-right text-[11px] text-gray-400">20:51</p>
+          </div>
+
+          <!-- Bubble 2: BUY -->
+          <div class="rounded-2xl rounded-tl-sm border border-white/5 bg-[#182533] p-4 shadow-md">
+            <p class="text-[13px] font-extrabold text-emeraldAccent">🚨 SINYAL SCALPING XAU/USD (5min)</p>
+            <div class="mt-2.5 space-y-1.5 text-[14px]">
+              <p><span class="text-gray-300">Arah:</span> <span class="font-bold text-emeraldAccent">BUY</span></p>
+              <p><span class="text-gray-300">Entry:</span> <span class="font-mono font-semibold text-white">3675.63</span></p>
+              <p><span class="text-gray-300">SL (30 pip):</span> <span class="font-mono font-semibold text-rose-400">3672.63</span></p>
+              <p><span class="text-gray-300">TP (30 pip):</span> <span class="font-mono font-semibold text-emeraldAccent">3678.63</span></p>
+            </div>
+            <p class="mt-3 text-[13px] leading-relaxed text-gray-200">
+              <span class="font-bold text-goldLight">Alasan:</span> Momentum bullish kuat pada 3 candle terakhir dengan penutupan harga membentuk higher high &amp; higher low.
+            </p>
+            <p class="mt-2 text-right text-[11px] text-gray-400">22:54</p>
+          </div>
+        `
+      },
+      news: {
+        title: "Bot Berita USD + AI",
+        avatar: "🌐",
+        avatarBg: "bg-gold text-obsidian",
+        html: `
+          <div class="rounded-2xl rounded-tl-sm border border-white/5 bg-[#182533] p-4 shadow-md">
+            <p class="text-[13px] font-extrabold text-goldLight">🚨 BERITA USD &amp; ANALISA AI</p>
+            <div class="mt-2.5 space-y-1 text-[13px]">
+              <p class="font-bold text-white">🔴 19:30 WIB — Core CPI m/m</p>
+              <p class="font-mono text-xs text-gray-300">Forecast: 0.3% | Prev: 0.2%</p>
+            </div>
+            <div class="mt-3 rounded-xl bg-black/25 p-3 text-[13px] text-gray-200 space-y-1">
+              <p class="font-bold text-emeraldAccent">🤖 Analisa Fundamental XAU/USD:</p>
+              <p>1. Bias Arah: <span class="font-bold text-rose-400">TURUN</span></p>
+              <p>2. Saran Posisi: <span class="font-bold text-white">WAIT &amp; SEE / SELL</span></p>
+              <p>3. Jika inflasi aktual sesuai forecast lebih tinggi, USD berpotensi menguat dan menekan harga emas.</p>
+            </div>
+            <p class="mt-2 text-right text-[11px] text-gray-400">07:00</p>
+          </div>
+        `
+      },
+      jurnal: {
+        title: "Bot Jurnal Auto-Saldo",
+        avatar: "📖",
+        avatarBg: "bg-sky-400 text-obsidian",
+        html: `
+          <div class="ml-auto max-w-[75%] rounded-2xl rounded-tr-sm bg-[#2B5278] px-4 py-2.5 text-right text-[13px] text-white shadow">
+            TP 58000 XAU buy
+            <span class="mt-0.5 block text-[10px] text-sky-200/80">23:10</span>
+          </div>
+          <div class="rounded-2xl rounded-tl-sm border border-white/5 bg-[#182533] p-4 shadow-md text-[13px]">
+            <p class="font-extrabold text-emeraldAccent">✅ Tercatat: TP</p>
+            <div class="mt-2 space-y-1 text-gray-200">
+              <p>• Nominal: <span class="font-mono font-bold text-emeraldAccent">+58.000</span></p>
+              <p>• Saldo Baru: <span class="font-mono font-bold text-white">1.058.000</span></p>
+              <p>• Ket: XAU buy</p>
+            </div>
+            <p class="mt-3 border-t border-white/10 pt-2.5 text-xs text-gray-300">
+              Ketik <span class="rounded bg-black/40 px-1.5 py-0.5 font-mono text-goldLight">/hariini</span> atau <span class="rounded bg-black/40 px-1.5 py-0.5 font-mono text-goldLight">/rekap</span> untuk cek winrate &amp; total profit.
+            </p>
+            <p class="mt-1.5 text-right text-[11px] text-gray-400">23:10</p>
+          </div>
+        `
+      }
+    };
+
+    const chatTitle = document.getElementById('chat-title');
+    const chatAvatar = document.getElementById('chat-avatar');
+    const chatBody = document.getElementById('chat-body');
+    const tabButtons = document.querySelectorAll('.tab-btn');
+
+    function renderTab(key) {
+      const data = samples[key];
+      if (!data) return;
+      chatTitle.textContent = data.title;
+      chatAvatar.textContent = data.avatar;
+      chatAvatar.className = "flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-lg shadow-md " + data.avatarBg;
+      chatBody.innerHTML = data.html;
+
+      tabButtons.forEach(btn => {
+        if (btn.getAttribute('data-tab') === key) {
+          btn.className = "tab-btn cursor-pointer inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-[#E5B842] to-[#D4A024] px-5 py-3 text-xs font-bold text-obsidian shadow-lg shadow-gold/15 transition sm:text-sm";
+        } else {
+          btn.className = "tab-btn cursor-pointer inline-flex items-center gap-2 rounded-xl border border-white/15 bg-[#151A22] px-5 py-3 text-xs font-semibold text-gray-200 transition hover:border-gold/50 sm:text-sm";
+        }
+      });
+    }
+
+    tabButtons.forEach(btn => {
+      btn.addEventListener('click', function () {
+        renderTab(this.getAttribute('data-tab'));
+      });
+    });
+
+    renderTab('scalping');
+  </script>
+</body>
+</html>
+
